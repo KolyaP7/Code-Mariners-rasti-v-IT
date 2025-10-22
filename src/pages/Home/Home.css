@@ -1,0 +1,18 @@
+.home-page h2 {
+  color: #333;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.goals-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.goals-list h3 {
+  grid-column: 1 / -1;
+  color: #555;
+  margin-bottom: 1rem;
+}
+

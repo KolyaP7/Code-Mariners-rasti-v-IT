@@ -1,27 +1,22 @@
 import React from 'react';
-import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
-import GoalSettingPage from './pages/GoalSettingPage';
-import EvaluationPage from './pages/EvaluationPage';
-import ResultsPage from './pages/ResultsPage';
-import './App.css'; // Добавим немного стилей для навигации
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Header from './components/Header/Header';
+import Home from './pages/Home/Home';
+import Team from './pages/Team/Team';
+// import Footer from './components/Footer/Footer'; // Можно добавить футер
 
 function App() {
   return (
     <Router>
       <div className="App">
-        <nav className="main-nav">
-          <Link to="/">Постановка целей</Link>
-          <Link to="/evaluate">Проведение оценки</Link>
-          <Link to="/results">Итоги и результаты</Link>
-        </nav>
-
-        <main className="content">
+        <Header />
+        <main>
           <Routes>
-            <Route path="/" element={<GoalSettingPage />} />
-            <Route path="/evaluate" element={<EvaluationPage />} />
-            <Route path="/results" element={<ResultsPage />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/team" element={<Team />} />
           </Routes>
         </main>
+        {/* <Footer /> */}
       </div>
     </Router>
   );
