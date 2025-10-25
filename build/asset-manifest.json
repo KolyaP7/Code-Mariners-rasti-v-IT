@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/KolyaP7/Code-Mariners-rasti-v-IT/static/css/main.d5e543be.css",
+    "main.js": "/KolyaP7/Code-Mariners-rasti-v-IT/static/js/main.fac14109.js",
+    "index.html": "/KolyaP7/Code-Mariners-rasti-v-IT/index.html",
+    "main.d5e543be.css.map": "/KolyaP7/Code-Mariners-rasti-v-IT/static/css/main.d5e543be.css.map",
+    "main.fac14109.js.map": "/KolyaP7/Code-Mariners-rasti-v-IT/static/js/main.fac14109.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d5e543be.css",
+    "static/js/main.fac14109.js"
+  ]
+}
